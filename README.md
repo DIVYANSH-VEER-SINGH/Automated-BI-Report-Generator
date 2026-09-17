@@ -30,5 +30,5 @@ python app.py
 
 A sample CSV is included inside the sample_data folder.
 
-NOTE : MODEL PERFOMES ON SELECTED CSV 
+NOTE : MODEL PERFOMES ONLY ON SELECTED CSV 
  
